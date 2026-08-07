@@ -1,0 +1,30 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# PostgreSQL dumps containing real data
+*.dump
+*.backup
+
+# Temporary files
+*.tmp
+*.log
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python, if you later add scripts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated exports
+exports/
